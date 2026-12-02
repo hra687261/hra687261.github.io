@@ -23,6 +23,10 @@ name = "Publications"
 srcDir = "pages"
 
 [[lean_lib]]
+name = "Software"
+srcDir = "pages"
+
+[[lean_lib]]
 name = "Talks"
 srcDir = "pages"
 

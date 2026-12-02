@@ -64,6 +64,7 @@ def theme : Theme := { Theme.default with
                 <nav class="nav-links">
                   <a class = {{navClass "Home"}} href="/">"Home"</a>
                   <a class = {{navClass "Publications"}} href="/Publications/">"Publications"</a>
+                  <a class = {{navClass "Software"}} href="/Software/">"Software"</a>
                   <a class = {{navClass "Talks"}} href="/Talks/">"Talks"</a>
                   <a class = {{navClass "Service"}} href="/Service/">"Service"</a>
                 </nav>
