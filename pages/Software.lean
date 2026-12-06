@@ -5,8 +5,8 @@ open Verso Genre Blog
 #doc (Page) "Software" =>
 
 Among the projects I work on/contribute to:
-- [DIVA](https://github.com/hra687261/diva): A verifier for subsets of C and
-  OCaml, written in Lean 4 and based on abstract interpretation and deductive
+- [DIVA](https://github.com/hra687261/diva): A verifier for subsets of C,
+  OCaml and Rust, written in Lean 4 and based on abstract interpretation and deductive
   verification. It relies on LLMs to write specs and implement code stubs,
   which are then verified with Lean.
   {link "https://github.com/hra687261/diva"}[]
