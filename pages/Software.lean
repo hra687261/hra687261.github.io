@@ -26,6 +26,9 @@ Among the projects I work on/contribute to:
 - [Benchpress](https://github.com/sneeuwballen/benchpress): A benchmarking and
   testing tool for automated solvers/provers (SAT, SMT, ATP, ...).
   {link "https://github.com/sneeuwballen/benchpress"}[]
+- [Catala](https://catala-lang.org/): A domain-specific programming language
+  designed for deriving correct-by-construction implementations from
+  legislative texts. {link "https://github.com/CatalaLang/catala"}[]
 - [smt-lsp-vscode-extension](https://github.com/hra687261/smt-lsp-vscode-extension):
   A VS Code extension providing LSP support with type-checking and syntax
   highlighting for SMT-LIB files.
