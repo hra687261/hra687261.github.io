@@ -6,9 +6,10 @@ open Verso Genre Blog
 
 Among the projects I work on/contribute to:
 - [DIVA](https://github.com/hra687261/diva): A verifier for subsets of C,
-  OCaml and Rust, written in Lean 4 and based on abstract interpretation and deductive
-  verification. It relies on LLMs to write specs and implement code stubs,
-  which are then verified with Lean.
+  OCaml and Rust, written in Lean 4. It combines abstract interpretation and
+  deductive verification to prove the absence of runtime errors and contract
+  compliance, with LLMs writing specs and implementing code stubs, all checked
+  by the Lean kernel.
   {link "https://github.com/hra687261/diva"}[]
 - [Alt-Ergo](https://alt-ergo.ocamlpro.com/): An SMT solver, designed for
   program verification. {link "https://github.com/OCamlPro/alt-ergo"}[]
